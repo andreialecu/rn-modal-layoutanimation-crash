@@ -1,0 +1,9 @@
+appId: dev.repro.modallayoutanimation
+---
+- extendedWaitUntil:
+    visible: Close
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: Close
+- waitForAnimationToEnd
+- assertVisible: Home

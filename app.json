@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "ModalRepro",
+    "slug": "rn-modal-layoutanimation-crash",
+    "ios": {
+      "bundleIdentifier": "dev.repro.modallayoutanimation"
+    }
+  }
+}
